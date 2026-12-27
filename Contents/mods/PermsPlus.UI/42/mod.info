@@ -1,0 +1,4 @@
+name=Permissions+ UI
+id=PermsPlus.UI
+description=Role menu. Type /perms ui.
+require=\PermsPlus.Core

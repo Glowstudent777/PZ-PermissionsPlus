@@ -1,0 +1,5 @@
+version=1
+title=Permissions+
+description=Role-based permissions that any mod can use.
+tags=Multiplayer
+visibility=unlisted

@@ -1,0 +1,4 @@
+name=Permissions+ Commands
+id=PermsPlus.Commands
+description=The /perms chat commands.
+require=\PermsPlus.Core
